@@ -1,4 +1,4 @@
-Seems to me that infected sailors sailors from the USS Roosevelt are not being included in the data reported by GovGuam and Johns Hopkins (which aggregates data from CDC and WHO).
+Seems to me that infected sailors sailors from the USS Roosevelt are not being included in the data reported by GovGuam and Johns Hopkins University (which aggregates data from CDC and WHO).
 
 Can anyone provide an accurate number for confirmed COVID-19 cases on Guam?
 

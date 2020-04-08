@@ -5,6 +5,9 @@
 
 ## Notes
 
+* Slides used in the presentation (24 MB):
+
+
 * Dr. Cabrera expresses willingness to share info on modeling efforts:
 https://www.facebook.com/kuamnews/videos/669775363852059/?t=4404
 

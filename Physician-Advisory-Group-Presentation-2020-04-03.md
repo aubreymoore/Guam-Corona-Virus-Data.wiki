@@ -5,8 +5,8 @@
 
 ## Notes
 
-* Slides used in the presentation (24 MB):
-
+* Slides used in the presentation:
+https://github.com/aubreymoore/Guam-Corona-Virus-Data/blob/master/docs/physicians-advisory-group-ebook.pdf
 
 * Dr. Cabrera expresses willingness to share info on modeling efforts:
 https://www.facebook.com/kuamnews/videos/669775363852059/?t=4404

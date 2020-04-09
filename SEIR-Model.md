@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/aubreymoore/Guam-Corona-Virus-Data/raw/master/cabrera-predictions.png">
+</p>
+
 In a [presentation by the Physician Advisory Group on May 3, 2020](https://github.com/aubreymoore/Guam-Corona-Virus-Data/wiki/Physician-Advisory-Group-Presentation-2020-04-03) Dr. Felix T. Cabrera presented predictions for the Guam COVID-19 outbreak based on results from the Goh SEIR model (Fig. 1 and 2). 
 
 An online interactive interface for this model, the [Epidemic Calculator](https://gabgoh.github.io/COVID/), allows the user to run the model using adjustable parameter values. Parameter sets can be saved in an URL. For example, the following URL, which contains default values, was copied from the **Export parameters** text box at the bottom of the **Epidemic Calculator** web page.

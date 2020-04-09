@@ -1,4 +1,4 @@
-Dr. Felix T. Cabrera provided the following predictions during a [presentation by the Physician Advisory Group on May 3, 2020](https://github.com/aubreymoore/Guam-Corona-Virus-Data/wiki/Physician-Advisory-Group-Presentation-2020-04-03) 
+Dr. Felix T. Cabrera provided the following predictions during a [presentation by the Physician Advisory Group on May 3, 2020](https://github.com/aubreymoore/Guam-Corona-Virus-Data/wiki/Physician-Advisory-Group-Presentation-2020-04-03). (Thanks to Dr. Cabrera and the Physicians Advisory Group for making their presentation slides publicly available.) 
 
 <p align="center">
 <img src="https://github.com/aubreymoore/Guam-Corona-Virus-Data/raw/master/images/cabrera-predictions.png">

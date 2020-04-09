@@ -1,1 +1,3 @@
+On May 3, 2020 Dr. Felix T. Cabrera presented predictions for the Guam COVID-19 outbreak based on results from a the Goh SEIR model (Fig. 1 and 2). An interactive interface which allows setting parameter values is available online at https://gabgoh.github.io/COVID/. 
+
 https://gabgoh.github.io/COVID/index.html?CFR=0.02&D_hospital_lag=5&D_incbation=5.2&D_infectious=2.9&D_recovery_mild=11.1&D_recovery_severe=28.6&I0=3&InterventionAmt=0.8&InterventionTime=25.599999999999998&P_SEVERE=0.2&R0=2.6&Time_to_death=32&logN=12.1

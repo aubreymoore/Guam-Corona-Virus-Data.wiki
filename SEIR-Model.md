@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/aubreymoore/Guam-Corona-Virus-Data/raw/master/cabrera-predictions.png">
+<img src="https://github.com/aubreymoore/Guam-Corona-Virus-Data/raw/master/images/cabrera-predictions.png">
 </p>
 
 In a [presentation by the Physician Advisory Group on May 3, 2020](https://github.com/aubreymoore/Guam-Corona-Virus-Data/wiki/Physician-Advisory-Group-Presentation-2020-04-03) Dr. Felix T. Cabrera presented predictions for the Guam COVID-19 outbreak based on results from the Goh SEIR model (Fig. 1 and 2). 

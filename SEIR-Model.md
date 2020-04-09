@@ -5,4 +5,4 @@ Parameter sets can be saved in an URL. For example, the following URL, which con
 https://gabgoh.github.io/COVID/?CFR=0.02&D_hospital_lag=5&D_incbation=5.2&D_infectious=2.9&D_recovery_mild=11.1&D_recovery_severe=28.6&I0=1&InterventionAmt=0.33333333333333337&InterventionTime=100&P_SEVERE=0.2&R0=2.2&Time_to_death=32&logN=15.761420707019587
 
 
-https://gabgoh.github.io/COVID/index.html?CFR=0.02&D_hospital_lag=5&D_incbation=5.2&D_infectious=2.9&D_recovery_mild=11.1&D_recovery_severe=28.6&I0=3&InterventionAmt=0.8&InterventionTime=25.599999999999998&P_SEVERE=0.2&R0=2.6&Time_to_death=32&logN=12.1
+[my test](https://gabgoh.github.io/COVID/index.html?CFR=0.02&D_hospital_lag=5&D_incbation=5.2&D_infectious=2.9&D_recovery_mild=11.1&D_recovery_severe=28.6&I0=3&InterventionAmt=0.8&InterventionTime=25.599999999999998&P_SEVERE=0.2&R0=2.6&Time_to_death=32&logN=12.1)
